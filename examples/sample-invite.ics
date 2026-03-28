@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MeetingMind//Meeting Scheduler Assistant//EN
+METHOD:REQUEST
+BEGIN:VEVENT
+UID:meeting-20260312-1800@meetingmind.ai
+DTSTAMP:20260305T130000Z
+DTSTART:20260312T180000Z
+DTEND:20260312T190000Z
+SUMMARY:Q2 Product Roadmap Planning
+DESCRIPTION:Scheduled via meeting-scheduler-assistant\n\nJoin: https://zoom.us/j/123456789\n\nAgenda:\n- Review Q1 progress\n- Define Q2 goals\n- Assign ownership for Q2 initiatives
+LOCATION:https://zoom.us/j/123456789
+ORGANIZER;CN=You:mailto:you@example.com
+ATTENDEE;CN=Alice:mailto:alice@example.com
+ATTENDEE;CN=Bob:mailto:bob@example.com
+ATTENDEE;CN=Charlie:mailto:charlie@example.com
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

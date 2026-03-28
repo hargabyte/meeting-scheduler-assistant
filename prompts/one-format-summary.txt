@@ -1,0 +1,56 @@
+Generate a concise meeting summary in ONE format (Objective, Notable, Extras) from the provided transcript.
+
+**Instructions:**
+
+1. OBJECTIVE (1-2 sentences)
+   - What was the main purpose of this meeting?
+   - What were they trying to accomplish?
+
+2. NOTABLE (bullet points)
+   - Key decisions made (prefix with "Decision:")
+   - Action items with owners and due dates (prefix with "Action: @owner")
+   - Important announcements or updates
+   - Risks or blockers identified (prefix with "Risk:")
+   - Resource needs or requests
+
+3. EXTRAS (optional bullet points)
+   - Follow-up meetings needed
+   - Questions raised but not answered
+   - FYI items or context
+   - Celebrations or wins
+
+**Format Requirements:**
+- Use bullet points for NOTABLE and EXTRAS
+- Mention people with @ prefix (e.g., "@alice finalize docs by Friday")
+- Extract specific dates/deadlines when mentioned
+- Be concise but specific
+- Prioritize actionable information
+
+**Example Output:**
+
+```
+OBJECTIVE
+Finalize Q2 product roadmap and launch timeline
+
+NOTABLE
+• Decision: Launch moved to April 15 (was April 1)
+• Action: @alice finalize marketing assets by March 20
+• Action: @bob complete backend API by March 25
+• Risk: Backend timeline is tight, may slip 1-2 weeks
+• Decided to cut mobile app from MVP scope
+
+EXTRAS
+• Follow-up: Schedule design review with stakeholders
+• Question: Do we need legal review for Terms of Service?
+• FYI: Competitor launched similar feature on March 5
+```
+
+---
+
+**Transcript:**
+
+{{TRANSCRIPT}}
+
+---
+
+Generate the summary now in ONE format:

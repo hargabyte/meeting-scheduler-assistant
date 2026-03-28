@@ -1,0 +1,28 @@
+# meeting-scheduler-assistant configuration
+
+# Free tier settings
+free_tier_limit: 5  # meetings per week
+max_participants_free: 5
+
+# Calendar integration
+calendar_connected: true
+calendar_provider: google  # or 'outlook'
+
+# Zoom integration
+zoom_connected: true
+zoom_api_key: YOUR_ZOOM_API_KEY_HERE
+zoom_api_secret: YOUR_ZOOM_API_SECRET_HERE
+
+# MeetingMind Pro (for auto-summaries)
+pro_tier: false  # Set to true for automatic summary generation
+
+# Meeting preferences
+default_duration_hours: 1.0
+default_days_ahead: 7
+earliest_hour: 9  # 9 AM
+latest_hour: 17  # 5 PM
+
+# Notification preferences
+send_email_summaries: true
+post_to_slack: false
+slack_channel: "#team-updates"
